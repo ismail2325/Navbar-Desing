@@ -1,0 +1,130 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+ /* <!-- ===============navbar section starts=============== --> */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    font-family: 'Poppins', sans-serif;
+    padding-top: 40px;
+}
+.section-1 {
+    background-color: #5580ff;
+}
+.section-1 .logo a{
+    font-size: 36px;
+    color: #fff;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links li {
+    list-style: none;
+    padding: 8px;
+    margin: 5px;
+}
+
+.nav-links li:last-child {
+    padding: 13px 40px;
+    background-color: #5580ff;
+    border-radius: 28px;
+    transition: all 0.6s;
+    margin-left: 30px;
+}
+
+.nav-links li:last-child:hover{
+    background-color: #ff8a73;
+    color: #fff;
+  
+}
+.nav-links li:last-child:hover a{
+    color: #fff;
+  
+}
+
+.nav-links a{
+    font-size: 18px;
+    color: #fff;
+    font-weight: 450;
+    margin: 5px 7.5px;
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+}
+
+.nav-links li:hover a{
+    color: #ff5981;
+    transition: all 0.6s;
+}
+
+.burger{
+  display:none;
+  cursor: pointer;
+}
+
+.burger div{
+  width:25px;
+  height:3px;
+  background-color:#fff;
+  margin: 5px;
+  transition: all 0.3s ease
+  
+}
+
+@keyframes navLinkFade{
+  from{
+    opacity:0;
+    transform: translateX(50px);
+  }
+  to{
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.toggle .line1 {
+    transform: rotate(-45deg) translate(-5px,6px);
+}
+
+.toggle .line2 {
+    transform: none;
+    opacity: 0;
+}
+
+.toggle .line3 {
+    transform: rotate(45deg) translate(-6px,-6px);
+}
+
+
+/* <!-- ===============navbar section ends=============== --> */
+
+
+
+
+
+
+
+
+
+
+
+ /* <!-- ===============header section starts=============== --> */
+ /* <!-- ===============xipper-landing section starts=============== --> */
+ /* <!-- ===============markating section starts=============== --> */
+ /* ===============video section starts=============== */
+ /* ===============Work shedule section starts=============== */
+ /* <!-- ===============card section starts=============== --> */
+  /* <!-- ===============faq section starts=============== --> */
+ /* <!-- ===============get app section starts=============== --> */
+ /* <!-- <!===============footer section  starts here===============> --> */
+/* <!-- <!===============footer section  starts here===============> --> */

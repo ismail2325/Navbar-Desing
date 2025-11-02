@@ -1,0 +1,80 @@
+
+/*
+################
+               start media screen and (max-width:768px) 
+################
+*/
+ 
+@media (max-width:768px){
+
+     /* <!-- ===============navbar section starts=============== --> */
+.section-1 {
+    height: 678px;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+  body{
+    overflow-x: hidden;
+  }
+
+
+.nav-links {
+    position: absolute;
+    right: 0px;
+    height: 328px;
+    top: 103px;
+    background-color: #3343A2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    transform: translateX(100%);
+    transition: transform 0.5s ease-in;
+    z-index: 3;
+    padding-bottom: 30px;
+    border-radius: 10px 0px 0px 50px;
+    /* box-shadow: 0px 0px 73px 0px rgba(0, 0, 0, 0.5); */
+    padding-top: 20px;
+}
+
+.nav-links li:last-child {
+    margin-left: 0px;
+}
+
+  .nav-links li{
+    opacity: 0;
+  }
+  
+  .burger{
+    display:block;
+  }
+  
+}
+
+.nav-active{
+  transform: translateX(0%);
+}
+ /* <!-- ===============navbar section ends=============== --> */
+
+
+
+
+
+
+
+
+
+
+ /* <!-- ===============header section starts=============== --> */
+ /* <!-- ===============need business section starts=============== --> */
+ /* <!-- ===============feedback section starts=============== --> */
+ /* ===============video section starts=============== */
+ /* ===============Markating section starts=============== */
+ /* <!-- ===============features section starts=============== --> */
+ /* <!-- ===============card section starts=============== --> */
+ /* <!-- ===============swiper section starts=============== --> */
+ /* <!-- <!===============faq section starts===============> --> */
+/* <!-- <!===============get app section starts===============> --> */
+/* <!-- <!===============footer section  starts here===============> --> */
